@@ -1,0 +1,39 @@
+{
+  "name": "Light Professional",
+  "id": "light",
+  "description": "Bright, clean theme optimized for well-lit environments and presentations",
+  "terminal": {
+    "yes_color": "#2563eb",
+    "no_color": "#dc2626",
+    "positive_pnl": "#16a34a",
+    "negative_pnl": "#dc2626",
+    "neutral_pnl": "#6b7280",
+    "title_color": "#111827",
+    "insight_color": "#4b5563",
+    "question_color": "#1d4ed8",
+    "border_style": "single"
+  },
+  "html": {
+    "background": "#f9fafb",
+    "foreground": "#1f2937",
+    "card_background": "#ffffff",
+    "border": "#d1d5db",
+    "yes_color": "#2563eb",
+    "no_color": "#dc2626",
+    "positive_pnl": "#16a34a",
+    "negative_pnl": "#dc2626",
+    "header_gradient_start": "#3b82f6",
+    "header_gradient_end": "#6366f1",
+    "accent": "#3b82f6"
+  },
+  "charts": {
+    "background": "#ffffff",
+    "foreground": "#1f2937",
+    "yes_color": "#3b82f6",
+    "no_color": "#ef4444",
+    "positive_pnl": "#22c55e",
+    "negative_pnl": "#ef4444",
+    "grid_color": "#e5e7eb",
+    "title_color": "#111827"
+  }
+}

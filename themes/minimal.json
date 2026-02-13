@@ -1,0 +1,39 @@
+{
+  "name": "Minimal Monochrome",
+  "id": "minimal",
+  "description": "Clean, minimal aesthetic with grayscale and muted accents",
+  "terminal": {
+    "yes_color": "#4a5568",
+    "no_color": "#718096",
+    "positive_pnl": "#38a169",
+    "negative_pnl": "#e53e3e",
+    "neutral_pnl": "#a0aec0",
+    "title_color": "#2d3748",
+    "insight_color": "#4a5568",
+    "question_color": "#2b6cb0",
+    "border_style": "rounded"
+  },
+  "html": {
+    "background": "#ffffff",
+    "foreground": "#2d3748",
+    "card_background": "#f7fafc",
+    "border": "#e2e8f0",
+    "yes_color": "#4299e1",
+    "no_color": "#a0aec0",
+    "positive_pnl": "#38a169",
+    "negative_pnl": "#e53e3e",
+    "header_gradient_start": "#667eea",
+    "header_gradient_end": "#764ba2",
+    "accent": "#4299e1"
+  },
+  "charts": {
+    "background": "#ffffff",
+    "foreground": "#2d3748",
+    "yes_color": "#4299e1",
+    "no_color": "#718096",
+    "positive_pnl": "#38a169",
+    "negative_pnl": "#e53e3e",
+    "grid_color": "#e2e8f0",
+    "title_color": "#2d3748"
+  }
+}

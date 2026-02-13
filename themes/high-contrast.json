@@ -1,0 +1,39 @@
+{
+  "name": "High Contrast Accessibility",
+  "id": "high-contrast",
+  "description": "Maximum contrast theme optimized for accessibility and visual impairments",
+  "terminal": {
+    "yes_color": "#00ff00",
+    "no_color": "#ff0000",
+    "positive_pnl": "#00ff00",
+    "negative_pnl": "#ffff00",
+    "neutral_pnl": "#ffffff",
+    "title_color": "#ffffff",
+    "insight_color": "#00ffff",
+    "question_color": "#ffffff",
+    "border_style": "heavy"
+  },
+  "html": {
+    "background": "#000000",
+    "foreground": "#ffffff",
+    "card_background": "#000000",
+    "border": "#ffffff",
+    "yes_color": "#00ff00",
+    "no_color": "#ff0000",
+    "positive_pnl": "#00ff00",
+    "negative_pnl": "#ffff00",
+    "header_gradient_start": "#00ff00",
+    "header_gradient_end": "#00ffff",
+    "accent": "#00ffff"
+  },
+  "charts": {
+    "background": "#000000",
+    "foreground": "#ffffff",
+    "yes_color": "#00ff00",
+    "no_color": "#ff0000",
+    "positive_pnl": "#00ff00",
+    "negative_pnl": "#ffff00",
+    "grid_color": "#666666",
+    "title_color": "#ffffff"
+  }
+}

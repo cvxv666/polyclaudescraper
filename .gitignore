@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Output folders
+output/
+
+# Event-specific output folders
+*-*/
+!*/.gitkeep
+
+# Test files
+test_*.html
+test_*.png
+test_charts/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Windows device files
+nul
+COM*
+CON*
+PRN*
+AUX*
+CLOCK$*
